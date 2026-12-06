@@ -4,34 +4,38 @@ I'm 20, a physics and chemistry student, and I build AI systems.
 
 I don't come from a computer science school, and I think that's an advantage. In science, you believe nothing until you've tested it: you form a hypothesis, measure, and correct. That's how I write code.
 
-🧪 Lab notebook
-##NeuralScope
+### Lab notebook
+## NeuralScope
 Hypothesis: people get weaker results from AI because they lack clear, practical examples of how to use it in their field.
 Experiment: NeuralScope, a media project that shares news and insights on how AI is used across different fields, and how to use it for better results.
 Result: in progress.
-##Translator
+## Translator
 Hypothesis: writing a book and translating it should not mean losing time or meaning.
 Experiment: Translator, a tool for writing books with AI assistance. It translates any document into any language while preserving its meaning, and lets AI work on your writing.
 Result: in progress.
 
-💡 What I believe
+ ## What I believe
 
 AI doesn't replace someone who knows how to think. It gives a single student the strength of a small team. That's why I use it to the fullest.
 
-🎯 My commitment
+## 🎯My commitment
 
 On December 6, 2026, I set myself a challenge: at least 40 real commits per day. No filler commits. Every commit must add something testable or documented. My contribution graph and streak are the proof, and they are public.
 
 <p align="center"> <img src="https://streak-stats.demolab.com?user=emmanuelakitikpa&hide_border=true" alt="GitHub streak" /> </p>
-🔭 What I'm interested in
+
+## What I'm interested in
 
 AI, autonomous agents, and software innovation across very different fields: science, education, business.
 
-🛠️ Tech
+ ## Tech
 
-Afficher l’image Afficher l’image Afficher l’image Afficher l’image
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,git,github" alt="Python, TypeScript, Git, GitHub" />
+</p>
 
 📫 Get in touch
+I write about AI, building, and learning in public.
 
 ✉️ akitikpaemmanuel2@gmail.com · 
 𝕏 @EAkitikpa · 
