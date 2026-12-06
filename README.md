@@ -1,27 +1,27 @@
 # Emmanuel Akitikpa
 
-J'ai 20 ans. J'étudie la physique-chimie et je construis des systèmes d'IA.
+I'm 20, a physics and chemistry student, and I build AI systems.
 
-Je ne viens pas d'une école d'informatique, et je pense que c'est un avantage. En science, on ne croit rien sans l'avoir testé : on pose une hypothèse, on mesure, on corrige. C'est comme ça que j'écris du code.
+I don't come from a computer science school, and I think that's an advantage. In science, you believe nothing until you've tested it: you form a hypothesis, measure, and correct. That's how I write code.
 
-## Ce que je construis
+## What I'm building
 
-**[NeuralScope](https://github.com/emmanuelakitikpa/neuralscope)** : un média qui partage des informations et l'actualité sur l'utilisation de l'IA dans différents domaines, et qui montre comment s'en servir pour obtenir de meilleurs résultats.
+**[NeuralScope](https://github.com/emmanuelakitikpa/neuralscope)**: a media project that shares news and insights on how AI is used across different fields, and how to use it to get better results.
 
-**[Translator](https://github.com/emmanuelakitikpa/translator)** : un outil pour écrire des livres avec l'aide de l'IA. Il traduit n'importe quel document dans n'importe quelle langue en conservant le sens, et permet de laisser l'IA travailler sur vos œuvres.
+**[Translator](https://github.com/emmanuelakitikpa/translator)**: a tool for writing books with AI assistance. It translates any document into any language while preserving its meaning, and lets AI work on your writing.
 
-## Ce que je crois
+## What I believe
 
-L'IA ne remplace pas quelqu'un qui sait réfléchir. Elle donne à un étudiant seul la force d'une petite équipe. C'est pour ça que je l'utilise à fond.
+AI doesn't replace someone who knows how to think. It gives a single student the strength of a small team. That's why I use it to the fullest.
 
-## Mon engagement
+## My commitment
 
-Le 6 décembre 2026, je me suis lancé un défi : **au moins 40 vrais commits par jour.**
-Pas de commits de remplissage. Chaque commit doit apporter quelque chose de testable ou de documenté.
-Mon graphique de contributions est la preuve, et il est public.
+On December 6, 2026, I set myself a challenge: **at least 40 real commits per day.**
+No filler commits. Every commit must add something testable or documented.
+My contribution graph is the proof, and it's public.
 
-## Je m'intéresse à
+## What I'm interested in
 
-L'IA, les agents autonomes, et l'innovation logicielle dans des domaines très différents : science, éducation, commerce.
+AI, autonomous agents, and software innovation across very different fields: science, education, business.
 
 ✉️ akitikpaemmanuel2@gmail.com · 𝕏 [@EAkitikpa](https://x.com/EAkitikpa) · ✍️ [Substack](https://substack.com/@emmanuelakitikpa)
