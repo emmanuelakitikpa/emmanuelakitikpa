@@ -1,3 +1,12 @@
+### 🧪 NeuralScope
+- **Hypothèse :** les gens utilisent mal l'IA faute de bons exemples concrets.
+- **Expérience :** un média qui partage l'actualité et les méthodes d'usage de l'IA.
+- **Résultat :** [en cours : nombre d'articles, de lecteurs...]
+
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&lines=Étudiant+en+physique-chimie;Je+construis+des+systèmes+d'IA;40+commits+par+jour)
+
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&text=Emmanuel%20Akitikpa&fontSize=36)
+
 # Emmanuel Akitikpa
 
 I'm 20, a physics and chemistry student, and I build AI systems.
