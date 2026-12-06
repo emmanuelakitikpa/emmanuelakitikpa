@@ -26,3 +26,7 @@ AI, autonomous agents, and software innovation across very different fields: sci
 ✉️ akitikpaemmanuel2@gmail.com · 𝕏 [@EAkitikpa](https://x.com/EAkitikpa) · ✍️ [Substack](https://substack.com/@emmanuelakitikpa)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Stats](https://github-readme-stats.vercel.app/api?username=emmanuelakitikpa&show_icons=true&theme=default)
+![Langages](https://github-readme-stats.vercel.app/api/top-langs/?username=emmanuelakitikpa&layout=compact)
+![Streak](https://streak-stats.demolab.com?user=emmanuelakitikpa)
+![Activité](https://github-readme-activity-graph.vercel.app/graph?username=emmanuelakitikpa)
