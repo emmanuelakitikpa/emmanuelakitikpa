@@ -5,14 +5,15 @@ I'm 20, a physics and chemistry student, and I build AI systems.
 I don't come from a computer science school, and I think that's an advantage. In science, you believe nothing until you've tested it: you form a hypothesis, measure, and correct. That's how I write code.
 
 🧪 Lab notebook
-NeuralScope
+##NeuralScope
 Hypothesis: people get weaker results from AI because they lack clear, practical examples of how to use it in their field.
 Experiment: NeuralScope, a media project that shares news and insights on how AI is used across different fields, and how to use it for better results.
 Result: in progress.
-Translator
+##Translator
 Hypothesis: writing a book and translating it should not mean losing time or meaning.
 Experiment: Translator, a tool for writing books with AI assistance. It translates any document into any language while preserving its meaning, and lets AI work on your writing.
 Result: in progress.
+
 💡 What I believe
 
 AI doesn't replace someone who knows how to think. It gives a single student the strength of a small team. That's why I use it to the fullest.
@@ -32,4 +33,10 @@ Afficher l’image Afficher l’image Afficher l’image Afficher l’image
 
 📫 Get in touch
 
-✉️ akitikpaemmanuel2@gmail.com · 𝕏 @EAkitikpa · ✍️ Substack
+✉️ akitikpaemmanuel2@gmail.com · 
+𝕏 @EAkitikpa · 
+<p align="center">
+  <a href="https://substack.com/@emmanuelakitikpa">
+    <img src="https://img.shields.io/badge/Read%20my%20Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white" alt="Read my Substack" />
+  </a>
+</p>
