@@ -1,7 +1,6 @@
 # Emmanuel Akitikpa
 
 I'm 20, a physics and chemistry student, and I build AI systems.
-
 I don't come from a computer science school, and I think that's an advantage. In science, you believe nothing until you've tested it: you form a hypothesis, measure, and correct. That's how I write code.
 
 ## What I'm building
@@ -25,3 +24,5 @@ My contribution graph is the proof, and it's public.
 AI, autonomous agents, and software innovation across very different fields: science, education, business.
 
 ✉️ akitikpaemmanuel2@gmail.com · 𝕏 [@EAkitikpa](https://x.com/EAkitikpa) · ✍️ [Substack](https://substack.com/@emmanuelakitikpa)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
