@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=Emmanuel%20Akitikpa&fontSize=38&fontColor=ffffff&fontAlignY=38" alt="Emmanuel Akitikpa" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=Emmanuel%20Akitikpa&fontSize=38&fontColor=ffffff&fontAlignY=38" alt="Emmanuel AKITIKPA" />
 </p>
 
 <p align="center">
