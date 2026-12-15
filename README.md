@@ -1,6 +1,6 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=Emmanuel%20Akitikpa&fontSize=38&fontColor=ffffff&fontAlignY=38" alt="Emmanuel AKITIKPA" />
-</p>
+</p> 
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&center=true&width=600&lines=Physics+%26+Chemistry+student;I+build+AI+systems;At+least+40+real+commits+a+day" alt="Typing animation" />
